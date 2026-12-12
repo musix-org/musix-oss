@@ -22,7 +22,7 @@
     "@discordjs/opus": "^0.11.0",
     "discord-webhook-node": "^1.1.8",
     "discord.js": "^14.28.1",
-    "dotenv": "^18.0.9",
+    "dotenv": "^18.0.10",
     "firebase": "^13.4.0",
     "firebase-admin": "^14.6.0",
     "he": "^2.0.0",
